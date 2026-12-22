@@ -1,0 +1,4 @@
+{ "name": "dwill-marine-site", "private": true, "type": "module",
+  "scripts": { "build": "node build.mjs",
+    "build:github": "SITE=https://rgwebd.github.io/dwillmarinedemo2 OUT=docs node build.mjs", "dev": "node build.mjs && node server.mjs dist 4173" },
+  "devDependencies": { "esbuild": "^0.25.0", "sharp": "^0.34.0", "three": "^0.188.0" } }
