@@ -20,8 +20,9 @@ npm run dev
 
 | To change | Edit |
 | --- | --- |
-| Phone, email, license, reviews, FAQs, photo captions | `src/data.mjs` |
+| Phone, email, license, reviews, FAQs, opening hours, photo descriptions | `src/data.mjs` |
 | The five service pages | `src/services.mjs` |
+| The service-area pages | `src/areas.mjs` |
 | Page layout, homepage copy, permit guide, SEO markup | `build.mjs` |
 | Colors, type, spacing | `src/style.css` |
 | Boards, deck, lake shapes, page header clips | `src/theme/` |
@@ -44,6 +45,9 @@ npm run dev
 
 ## Facts to keep current
 
+- Opening hours are blank because none are posted anywhere official. Once confirmed, fill in `hours` in `src/data.mjs` and match them on the Google Business Profile.
+- The service-area pages quote county and state rules checked on December 22, 2026. The Keystone Heights page also mentions lake levels and the Black Creek project, which will change.
+- Lake shorelines come from US Census Bureau and USGS maps.
 - The review count and rating are dated in `src/data.mjs`. Update them together with the date.
 - The permit guide was checked against the 2026 Florida Statutes on December 21, 2026. Recheck it every year.
 - Review and rating markup is left out of the structured data on purpose. Google doesn't allow a business to mark up reviews of itself on its own site.

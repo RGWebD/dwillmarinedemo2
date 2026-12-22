@@ -2,13 +2,14 @@
 // Change a fact here and the pages, structured data, llms.txt and sitemap all follow.
 export const SITE = (process.env.SITE || 'https://www.dwillmarine.com').replace(/\/$/, ''); // address the site is served from, folder included
 export const FORM_ENDPOINT = process.env.FORM_ENDPOINT || ''; // set to a form/CRM URL to receive leads directly
-export const REVIEWED = '2026-12-21';
+export const REVIEWED = '2026-12-22';
 export const biz = {
   name: 'D.Will Marine LLC', short: 'D.Will Marine', phone: '(904) 536-1493', tel: '+19045361493',
   email: 'd.will.marineconstruction@gmail.com', owner: 'Daniel Williams', founded: '2019',
   license: 'CGC1535302', city: 'Keystone Heights', zip: '32656',
   facebook: 'https://www.facebook.com/daniel.will44', google: 'https://www.google.com/search?kgmid=/g/11zch21g5_',
   rating: '5.0', ratingCount: 13, ratingDate: 'December 2026',
+  hours: [], // not posted anywhere official yet. When Daniel confirms: [['Monday', '07:00', '17:00'], ...] and it goes into the search data
 };
 export const G = 'Google review';
 export const reviews = {
@@ -60,14 +61,9 @@ export const alts = {
   'boathouse-framing': 'Boathouse roof framing in fresh pine at the edge of a lake',
   'waterside-pavilion': 'Open gable pavilion with a metal roof on a waterside deck',
 };
-export const caps = {
-  'boat-lift-santa-fe-lake': 'Lift and slip, Santa Fe Lake', 'boathouse-interior-golden-hour': 'Boathouse, just before sundown', 'crew-roofing-boathouse': 'Roof day', 'pilings-and-stringers': 'Ready for decking',
-  'hip-roof-boathouse-two-lifts': 'Covered slip, open slip, two lifts', 'dock-walkway-spanish-moss': 'The walk out', 'gazebo-pier-walkway': 'Pier and gazebo', 'gazebo-roof-framing': 'Gazebo rafters, looking up', 'composite-walkway-cable-rail': 'Raised walkway, cable rail',
-  'wood-bulkhead-shoreline': 'New bulkhead, backfilled', 'cypress-boardwalk': 'Boardwalk through the cypress', 'pontoon-on-lift': 'Pontoon, up and dry', 'covered-lift-composite-dock': 'Covered lift, gray decking', 'lakefront-boathouse-sun-deck': 'Boathouse with a sun deck', 'long-dock-rope-rail': 'Long dock, rope rail', 'bulkhead-lily-pads': 'Bulkhead along the lilies',
-};
 export const faqs = [
   ['What does D.Will Marine build?', 'D.Will Marine LLC builds custom docks, floating docks, boathouses, boat lifts, bulkheads and seawalls, walkways, gazebos and waterfront decks. The crew also repairs and redecks existing docks and removes old ones.'],
-  ['Where does D.Will Marine work?', 'D.Will Marine works on lakes and rivers around Keystone Heights and Gainesville, Florida. Past projects include Santa Fe Lake near Melrose, Lake Geneva in Keystone Heights and the St. Johns River. If you’re elsewhere in North Florida, call <a href="tel:+19045361493">(904) 536-1493</a> and ask.'],
+  ['Where does D.Will Marine work?', 'D.Will Marine works on lakes and rivers around Keystone Heights and Gainesville, Florida. Past projects include Santa Fe Lake near Melrose, Lake Geneva in Keystone Heights and the St. Johns River. See the <a href="/service-area/">full service area</a>. If you’re elsewhere in North Florida, call <a href="tel:+19045361493">(904) 536-1493</a> and ask.'],
   ['How much does a dock cost?', 'It depends on the length, the water depth, whether you want a roof or lift, the decking and the permits. Simple, small docks can start in the thousands of dollars, and large or complex projects can run far higher. Estimates are free, so the fastest way to a real number is to <a href="/contact/">send your address and what you have in mind</a>.'],
   ['How long does it take to build a dock?', 'Simple projects often take a few weeks, and complex ones can take several months. One recent example: for William Beck, the crew started on November 3, 2026 and finished on November 30. That covered removing the old dock and building a new one with two boat slips and two lifts.'],
   ['Do I need a permit to build a dock in Florida?', 'Often, but not always. Florida law exempts many private docks of 1,000 square feet or less over water from a state permit. The limit drops to 500 square feet in Outstanding Florida Waters such as Santa Fe Lake. County rules can still apply. D.Will Marine helps you through the permitting. <a href="/florida-dock-permits/">Read the plain-English permit guide</a>.'],

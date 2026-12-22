@@ -31,7 +31,7 @@ const LOOP = 3.4; $$('[data-clip]').forEach((ov) => {
 });
 
 // photo viewer
-const lb = $('.lb'); if (lb) { $$('.wall button').forEach((b) => b.addEventListener('click', () => { const i = $('img', b); $('img', lb).src = b.dataset.full; $('img', lb).alt = i.alt; $('p', lb).textContent = i.alt; lb.showModal(); })); lb.addEventListener('click', (e) => { if (!e.target.closest('img')) lb.close(); }); }
+const lb = $('.lb'); if (lb) { $$('.wall button').forEach((b) => b.addEventListener('click', () => { const i = $('img', b); $('img', lb).src = b.dataset.full; $('img', lb).alt = i.alt; lb.showModal(); })); lb.addEventListener('click', (e) => { if (!e.target.closest('img')) lb.close(); }); }
 
 // ---------- 3D scene, shared by the build story and the designer ----------
 let dock = null, where = 'build', user = null, visible = { build: false, view: false };

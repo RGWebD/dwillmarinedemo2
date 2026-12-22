@@ -23,6 +23,13 @@
 - [Dock repair and redecking](https://rgwebd.github.io/dwillmarinedemo2/dock-repair/): New boards, reset pilings and storm repairs for docks with life left in them.
 - [Walkways, gazebos and decks](https://rgwebd.github.io/dwillmarinedemo2/walkways-gazebos-decks/): Boardwalks through the cypress, gazebo piers and covered decks by the water.
 
+## Service area
+
+- [Keystone Heights](https://rgwebd.github.io/dwillmarinedemo2/keystone-heights-docks/): Home base. Bulkheads and docks on Lake Geneva and the lakes around town.
+- [Santa Fe Lake and Melrose](https://rgwebd.github.io/dwillmarinedemo2/santa-fe-lake-docks/): Lifts, slips and docks near Melrose, on a lake with its own size limits.
+- [Gainesville](https://rgwebd.github.io/dwillmarinedemo2/gainesville-docks/): Docks, repairs and walkways across Alachua County.
+- [St. Johns River](https://rgwebd.github.io/dwillmarinedemo2/st-johns-river-docks/): Boathouses and bulkheads on big water, including storm rebuilds.
+
 ## Guides and tools
 
 - [Florida dock permits in plain English](https://rgwebd.github.io/dwillmarinedemo2/florida-dock-permits/): exemption sizes, replacement rules, seawalls, and why Santa Fe Lake has a 500 square foot limit
@@ -38,7 +45,7 @@ D.Will Marine LLC builds custom docks, floating docks, boathouses, boat lifts, b
 
 ### Where does D.Will Marine work?
 
-D.Will Marine works on lakes and rivers around Keystone Heights and Gainesville, Florida. Past projects include Santa Fe Lake near Melrose, Lake Geneva in Keystone Heights and the St. Johns River. If you’re elsewhere in North Florida, call (904) 536-1493 and ask.
+D.Will Marine works on lakes and rivers around Keystone Heights and Gainesville, Florida. Past projects include Santa Fe Lake near Melrose, Lake Geneva in Keystone Heights and the St. Johns River. See the full service area. If you’re elsewhere in North Florida, call (904) 536-1493 and ask.
 
 ### How much does a dock cost?
 
