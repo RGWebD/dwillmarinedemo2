@@ -13,7 +13,7 @@ if (location.hash.length > 1) { const el = document.getElementById(location.hash
 // first visit: the deck goes down, then lifts. Any key, tap, wheel or the button skips it.
 const introDone = new Promise((done) => { if (!root.classList.contains('intro')) return done(); let over = false;
   const end = () => { if (over) return; over = true; root.classList.remove('intro', 'in-skip'); for (const n of evs) removeEventListener(n, skip); done(); }, skip = () => { root.classList.add('in-skip'); setTimeout(end, 250); }, evs = ['keydown', 'wheel', 'touchmove', 'pointerdown'];
-  evs.forEach((n) => addEventListener(n, skip, { passive: true })); $('.in-x').addEventListener('click', skip); $('.in').addEventListener('animationend', (e) => { if (e.animationName === 'in-gone') end(); }); setTimeout(end, 6000); });
+  evs.forEach((n) => addEventListener(n, skip, { passive: true })); $('.in-x').addEventListener('click', skip); $('.opening').addEventListener('animationend', (e) => { if (e.animationName === 'in-gone') end(); }); setTimeout(end, 6000); });
 
 // page headers: play the build once, then keep the water moving
 const LOOP = 3.4; $$('[data-clip]').forEach((ov) => {
