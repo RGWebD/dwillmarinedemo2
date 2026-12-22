@@ -10,6 +10,26 @@ const sheet = $('.sheet'); $('.menu')?.addEventListener('click', () => sheet.sho
 // arriving from another page with a #section link: land on it at once, even though the scroll story above is long
 if (location.hash.length > 1) { const el = document.getElementById(location.hash.slice(1)), jump = () => el?.scrollIntoView({ behavior: 'instant' }); jump(); addEventListener('load', jump, { once: true }); }
 
+// first visit: the deck goes down, then lifts. Any key, tap, wheel or the button skips it.
+const introDone = new Promise((done) => { if (!root.classList.contains('intro')) return done(); let over = false;
+  const end = () => { if (over) return; over = true; root.classList.remove('intro', 'in-skip'); for (const n of evs) removeEventListener(n, skip); done(); }, skip = () => { root.classList.add('in-skip'); setTimeout(end, 250); }, evs = ['keydown', 'wheel', 'touchmove', 'pointerdown'];
+  evs.forEach((n) => addEventListener(n, skip, { passive: true })); $('.in-x').addEventListener('click', skip); $('.in').addEventListener('animationend', (e) => { if (e.animationName === 'in-gone') end(); }); setTimeout(end, 6000); });
+
+// page headers: play the build once, then keep the water moving
+const LOOP = 3.4; $$('[data-clip]').forEach((ov) => {
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return; const sec = ov.closest('.over'), btn = $('.still', sec), v = document.createElement('video');
+  const finished = () => { $$('source,img', ov).forEach((s) => { for (const k of ['srcset', 'src']) if (s.hasAttribute(k)) s.setAttribute(k, s.getAttribute(k).replaceAll(/-a-(t|1280|1920)\./g, '-b-$1.')); }); v.remove(); btn.hidden = true; };
+  if (navigator.connection?.saveData) return finished();
+  Object.assign(v, { muted: true, playsInline: true, preload: 'auto', tabIndex: -1 }); v.setAttribute('aria-hidden', 'true'); const s = matchMedia('(max-width:700px)').matches ? 't' : 'w';
+  let paused = false, seen = true; const play = () => { if (!paused && seen) v.play().catch((e) => { if (e.name === 'NotAllowedError') finished(); }); };
+  v.addEventListener('playing', () => { v.classList.add('on'); btn.hidden = false; }, { once: true }); v.addEventListener('ended', () => { v.currentTime = LOOP; play(); });
+  btn.addEventListener('click', () => { paused = !paused; btn.textContent = paused ? 'Play the water' : 'Pause the water'; paused ? v.pause() : play(); });
+  const start = () => setTimeout(() => {
+    for (const [c, t] of [['av1', s === 'w' ? 'av01.0.08M.08' : 'av01.0.05M.08'], ['h264', s === 'w' ? 'avc1.640028' : 'avc1.64001f']]) { const o = document.createElement('source'); o.src = `${ov.dataset.clip}-${s}-${c}.mp4`; o.type = `video/mp4; codecs="${t}"`; o.addEventListener('error', () => { if (c === 'h264') finished(); }); v.append(o); }
+    ov.append(v); new IntersectionObserver(([e]) => { seen = e.isIntersecting; seen ? play() : v.pause(); }).observe(sec); }, 250); // after first paint, so the words and photo come first
+  document.readyState === 'complete' ? start() : addEventListener('load', start, { once: true });
+});
+
 // photo viewer
 const lb = $('.lb'); if (lb) { $$('.wall button').forEach((b) => b.addEventListener('click', () => { const i = $('img', b); $('img', lb).src = b.dataset.full; $('img', lb).alt = i.alt; $('p', lb).textContent = i.alt; lb.showModal(); })); lb.addEventListener('click', (e) => { if (!e.target.closest('img')) lb.close(); }); }
 
@@ -52,7 +72,7 @@ function start() {
     const d = await m.createDock(c, { mobile: innerWidth < 760 }); d.DEFAULT = m.DEFAULT; dock = d; if (!scene || !live) { where = ''; } fit(); if (live && scene) dock.frame(0.016, { build: p, day: p }); requestAnimationFrame(() => c.classList.add('on')); root.dataset.scene = 'ready';
   } catch (e) { console.warn('3D scene unavailable, showing the still image instead.', e); root.dataset.scene = 'off'; } };
   // Start on the first sign of life, or a few seconds after load. The files are fetched ahead of time, so nothing waits on the network.
-  let went = false; const once = () => { if (!went) { went = true; go(); } };
+  let went = false; const once = () => { if (!went) { went = true; introDone.then(go); } };
   if (scrollY > 0) return once();
   for (const n of ['pointermove', 'pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll']) addEventListener(n, once, { once: true, passive: true });
   const loaded = () => { setTimeout(once, 3500); (window.requestIdleCallback || setTimeout)(() => ['js/dock3d.js', 'tex/wood.webp', 'tex/pile.webp', 'tex/trees.webp'].forEach((f) => { const l = document.createElement('link'); l.rel = 'prefetch'; l.href = new URL('../' + f, import.meta.url).href; document.head.append(l); })); };

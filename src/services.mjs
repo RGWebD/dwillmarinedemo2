@@ -1,5 +1,5 @@
 export const services = [
-{ slug: 'docks', nav: 'Docks', name: 'Custom docks', img: 'dock-walkway-spanish-moss', blurb: 'Fixed and floating docks, sized to your shoreline, your water depth and how you use the lake.',
+{ slug: 'docks', scene: '3D view of a new dock, with its pilings running down through the water to the lakebed', nav: 'Docks', name: 'Custom docks', img: 'dock-walkway-spanish-moss', blurb: 'Fixed and floating docks, sized to your shoreline, your water depth and how you use the lake.',
   title: 'Custom Dock Builder in Keystone Heights & Gainesville, FL', desc: 'D.Will Marine builds custom docks on lakes and rivers around Keystone Heights, Melrose and Gainesville, FL. Licensed, 5.0 on Google. Free estimates: (904) 536-1493.',
   h1: 'Custom docks for North Florida lakes', answer: 'D.Will Marine LLC designs and builds custom docks around Keystone Heights, Santa Fe Lake and Gainesville, Florida. A typical project covers the pilings, framing and decking, plus any roof, slip or lift you want. The crew can also remove the old dock first.',
   secs: [
@@ -11,7 +11,7 @@ export const services = [
     ['How long should my dock be?', 'Long enough to reach usable water when the lake is low. Many North Florida lakes have shallow, gently sloping shores, so the walkway is often the longest part of the dock. You can try different lengths in the <a href="/#design">dock designer</a>, and Daniel will confirm the depth on site.'],
     ['Fixed or floating dock?', 'A fixed dock sits on pilings and feels solid underfoot. A floating dock rises and falls with the water, which helps where levels change a lot. D.Will Marine builds both and can recommend one after seeing your shoreline.'],
     ['Do you remove the old dock?', 'Yes. For one recent customer, the crew demolished the old dock and built its replacement as a single job, start to finish, in November 2026.']] },
-{ slug: 'boat-lifts-boathouses', nav: 'Lifts & boathouses', name: 'Boat lifts and boathouses', img: 'pontoon-on-lift', blurb: 'Covered slips and lifts that carry the boat clear of the water, including Tide Tamer lifts.',
+{ slug: 'boat-lifts-boathouses', scene: '3D view of a pontoon boat raised on a lift under a boathouse roof, with the pilings visible below the water', nav: 'Lifts & boathouses', name: 'Boat lifts and boathouses', img: 'pontoon-on-lift', blurb: 'Covered slips and lifts that carry the boat clear of the water, including Tide Tamer lifts.',
   title: 'Boat Lifts & Boathouses near Keystone Heights & Gainesville, FL', desc: 'Covered boat slips, boathouses and boat lifts built by D.Will Marine on Santa Fe Lake and across North Florida. Licensed, 5.0 on Google. Call (904) 536-1493.',
   h1: 'Boat lifts and boathouses', answer: 'D.Will Marine LLC builds boathouses and installs boat lifts on North Florida lakes and rivers, including Santa Fe Lake and the St. Johns River. A lift raises your boat out of the water between trips, and a roof keeps the sun and rain off it.',
   secs: [
@@ -23,7 +23,7 @@ export const services = [
     ['Can you add a lift to the dock I already have?', 'Sometimes. It depends on the pilings, the water depth and the weight of the boat. Send a few photos to <a href="tel:+19045361493">(904) 536-1493</a> and Daniel can tell you what is realistic.'],
     ['Can I have two slips?', 'Yes. William Beck’s dock, finished on November 30, 2026, has one covered slip and one open slip with a Tide Tamer lift in each.'],
     ['Do you handle the electrical work for the lift?', 'Power to a dock is usually a separate job for a licensed electrician. Ask Daniel how that would work for your project so the timing lines up.']] },
-{ slug: 'bulkheads-seawalls', nav: 'Bulkheads', name: 'Bulkheads and seawalls', img: 'wood-bulkhead-shoreline', blurb: 'New walls and replacements that stop the bank from washing into the lake.',
+{ slug: 'bulkheads-seawalls', scene: '3D view of a wood bulkhead holding back the shore, above and below the waterline', nav: 'Bulkheads', name: 'Bulkheads and seawalls', img: 'wood-bulkhead-shoreline', blurb: 'New walls and replacements that stop the bank from washing into the lake.',
   title: 'Bulkhead & Seawall Contractor near Keystone Heights & Gainesville', desc: 'Is your bank washing out? D.Will Marine builds and replaces bulkheads and seawalls on North Florida lakes and rivers. Licensed. Free estimates: (904) 536-1493.',
   h1: 'Bulkheads and seawalls that hold your shoreline', answer: 'D.Will Marine LLC builds, repairs and replaces bulkheads and seawalls on lakes and rivers around Keystone Heights and Gainesville, Florida. A bulkhead is a wall at the water’s edge that holds your soil in place and stops waves from carving away the yard.',
   secs: [
@@ -35,7 +35,7 @@ export const services = [
     ['Is a bulkhead the same as a seawall?', 'People use the words for the same thing on most lakes: a wall at the water’s edge. Strictly speaking, a bulkhead mainly holds soil back, and a seawall mainly stands up to waves.'],
     ['Do I need a permit to replace a seawall in Florida?', 'Florida law exempts restoring a seawall at its previous location, or within 18 inches in front of it, from a state environmental permit. Coastal and local rules can still apply. See <a href="/florida-dock-permits/">the permit guide</a> for the details.'],
     ['Can a bulkhead be repaired?', 'Sometimes. If the damage is limited to a section or the cap, a repair may be enough. If the whole wall is leaning, replacement is usually the better spend.']] },
-{ slug: 'dock-repair', nav: 'Dock repair', name: 'Dock repair and redecking', img: 'new-boathouse-after', blurb: 'New boards, reset pilings and storm repairs for docks with life left in them.',
+{ slug: 'dock-repair', scene: '3D view of a leaning, weathered dock being straightened and rebuilt with new boards', nav: 'Dock repair', name: 'Dock repair and redecking', img: 'new-boathouse-after', blurb: 'New boards, reset pilings and storm repairs for docks with life left in them.',
   title: 'Dock Repair & Redecking near Keystone Heights & Gainesville, FL', desc: 'Soft boards, sunken pilings or storm damage? D.Will Marine repairs and redecks docks around Keystone Heights, Melrose and Gainesville, FL. Call (904) 536-1493.',
   h1: 'Dock repair and redecking', answer: 'D.Will Marine LLC repairs and redecks docks around Keystone Heights, Melrose and Gainesville, Florida. The work ranges from replacing worn boards to resetting pilings that have sunk, and rebuilding boathouses after storms.',
   secs: [
@@ -47,11 +47,11 @@ export const services = [
     ['How do I know if my dock is unsafe?', 'Warning signs include boards that feel soft or bounce, loose fasteners, a deck that has started to lean or dip, and pilings that move when you push them. Keep people off it until someone has checked it.'],
     ['Do I need a permit to repair a dock in Florida?', 'State law exempts repairing or replacing an existing dock if it stays within 5 feet of the same location, is no larger than before and uses no fill. Local rules can still apply. <a href="/florida-dock-permits/">Read the permit guide</a>.'],
     ['Will you repair a dock you didn’t build?', 'Yes. Send photos and your address and Daniel can tell you what he’d want to look at on site.']] },
-{ slug: 'walkways-gazebos-decks', nav: 'Walkways & decks', name: 'Walkways, gazebos and decks', img: 'cypress-boardwalk', blurb: 'Boardwalks through the cypress, gazebo piers and covered decks by the water.',
+{ slug: 'walkways-gazebos-decks', scene: '3D view of a boardwalk through cypress trees, above and below the water', nav: 'Walkways & decks', name: 'Walkways, gazebos and decks', img: 'cypress-boardwalk', blurb: 'Boardwalks through the cypress, gazebo piers and covered decks by the water.',
   title: 'Boardwalks, Gazebos & Waterfront Decks in North Florida', desc: 'Boardwalks over wet ground, gazebo piers and covered waterfront decks built by D.Will Marine around Keystone Heights and Gainesville, FL. Call (904) 536-1493.',
   h1: 'Walkways, gazebos and waterfront decks', answer: 'D.Will Marine LLC builds boardwalks, gazebo piers, pavilions and covered decks around Keystone Heights and Gainesville, Florida, for homeowners and for communities with shared waterfront.',
   secs: [
-    ['Cross the wet part', 'A raised walkway gets you from the yard to open water without wading through mud, and it leaves the plants and roots below mostly undisturbed.', 'cypress-boardwalk'],
+    ['Cross the wet part', 'A raised walkway gets you from the yard to open water without wading through mud, and it leaves the plants and roots below mostly undisturbed.', 'gazebo-pier-walkway'],
     ['Give people a place to stop', 'A gazebo at the end of a pier turns a walk into somewhere to sit. Built-in benches and full railings make it work for guests of every age.', 'gazebo-benches'],
     ['Cover the deck you already have', 'A roof can turn a deck nobody uses into the best room in the house. The crew matches the new roof to the lines of your home.', 'waterside-pavilion'] ],
   facts: [['Walkways', 'Over marsh, lake edge or slope'], ['Railings', 'Wood pickets, cable or rope'], ['Roofs', 'Metal, over new or existing decks'], ['Clients', 'Homes and communities']],

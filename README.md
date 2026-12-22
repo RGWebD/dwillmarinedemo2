@@ -24,6 +24,8 @@ npm run dev
 | The five service pages | `src/services.mjs` |
 | Page layout, homepage copy, permit guide, SEO markup | `build.mjs` |
 | Colors, type, spacing | `src/style.css` |
+| Boards, deck, lake shapes, page header clips | `src/theme/` |
+| Fonts (Sansita One, National Park) | `src/fonts/` |
 | The 3D dock and lake | `src/js/dock3d.js` |
 | Scroll story, designer, form | `src/js/main.js` |
 
